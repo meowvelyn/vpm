@@ -38,6 +38,8 @@ required. Disable preview branch builds initially; these settings target product
 
 ## Updating packages
 
+Latest Toolbox release: [0.7.1](https://github.com/meowvelyn/toolbox/releases/tag/v0.7.1). It improves screenshot hierarchy activation and adds folder pickers.
+
 Cloudflare automatically builds when commits are pushed to `main` in this
 repository. A new release in the separate `meowvelyn/toolbox` repository does
 not trigger that build. After publishing a Toolbox release, trigger a fresh
